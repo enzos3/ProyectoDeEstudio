@@ -1,0 +1,8 @@
+{
+  "name": "@systems-notebook/web",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "tsc -b && vite build", "typecheck": "tsc -b --pretty false", "test": "echo Web smoke test: build covers TypeScript" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "react-markdown": "latest", "remark-gfm": "latest", "mermaid": "latest" },
+  "devDependencies": { "@types/react": "latest", "@types/react-dom": "latest", "typescript": "latest" }
+}

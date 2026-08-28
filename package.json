@@ -1,0 +1,15 @@
+{
+  "name": "systems-notebook",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --workspaces",
+    "start": "npm run start -w @systems-notebook/api",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces",
+    "db:migrate": "npm run db:migrate -w @systems-notebook/api",
+    "db:seed": "npm run db:seed -w @systems-notebook/api",
+    "tools:check": "npm run tools:check -w @systems-notebook/api"
+  }
+}
